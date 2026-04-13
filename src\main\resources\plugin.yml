@@ -1,0 +1,39 @@
+name: FatsanPerms
+version: 1.0.0
+main: com.fatsan1975.fatsanperms.FatsanPermsPlugin
+description: robust Folia/Paper permissions plugin
+author: Fatsan1975
+prefix: FP
+api-version: '1.21.11'
+load: STARTUP
+folia-supported: true
+softdepend:
+  - Vault
+  - PlaceholderAPI
+commands:
+  fp:
+    description: FatsanPerms administration command
+    aliases:
+      - fatsanperms
+    usage: /<command> help
+permissions:
+  fatsanperms.admin:
+    description: Grants access to all FatsanPerms administration subcommands.
+    default: op
+    children:
+      fatsanperms.reload: true
+      fatsanperms.user.modify: true
+      fatsanperms.group.modify: true
+      fatsanperms.debug: true
+  fatsanperms.reload:
+    description: Allows reloading FatsanPerms configuration and message files.
+    default: op
+  fatsanperms.user.modify:
+    description: Allows modifying user permissions, groups, and primary groups.
+    default: op
+  fatsanperms.group.modify:
+    description: Allows creating, deleting, and editing groups.
+    default: op
+  fatsanperms.debug:
+    description: Allows viewing debug and diagnostic output from FatsanPerms.
+    default: op
