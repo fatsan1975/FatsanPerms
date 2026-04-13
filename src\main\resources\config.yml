@@ -1,0 +1,31 @@
+# FatsanPerms ana ayarlari / main settings
+
+# Varsayilan dil: en veya tr
+# Default language: en or tr
+default-language: en
+
+# Sunucuya ilk kez giren veya hic grup atanmamissa kullanilan varsayilan grup
+# Default group used for players without an explicit group assignment
+default-group: default
+
+# Ayrintili tanilama loglari acilsin mi?
+# Enable verbose debug logging?
+debug-logging: false
+
+persistence:
+  # Kaydetme islemleri bu sure boyunca biriktirilir
+  # Save operations are debounced for this many milliseconds
+  save-debounce-millis: 750
+
+  # Gecici izin ve grup sureleri bu aralikla temizlenir
+  # Interval for proactive expired-entry cleanup
+  expiration-cleanup-seconds: 30
+
+  # Ozet disa aktarim dosyalari icin klasor adi
+  # Directory name for export summary files
+  export-directory: exports
+
+display:
+  # Gecici veriler ve debug ciktilari icin tarih bicimi
+  # Date/time format used in temp entry displays and debug output
+  datetime-format: "yyyy-MM-dd HH:mm:ss z"
